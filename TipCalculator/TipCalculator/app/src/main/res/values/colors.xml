@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="bg_color">#FFFFFF</color>
+    <color name="input_bg">#F2DDE4</color>
+    <color name="tip_text_color">#0B1D26</color>
+    <color name="switch_track">#F2DDE4</color>
+    <color name="switch_thumb">#7A6B6F</color>
+    <color name="hint_active_color">#9B405E</color>
+</resources>
